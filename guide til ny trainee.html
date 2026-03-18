@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bordplader – komplet overblik</title>
+
+<style>
+body {font-family: Arial, sans-serif; margin:0; background:#f4f6f9;}
+header {background:#2c3e50; color:white; text-align:center; padding:25px;}
+.container {display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; padding:20px;}
+.card {background:white; border-radius:12px; padding:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1); cursor:pointer; transition:0.3s;}
+.card:hover {transform:scale(1.03);} 
+.details {display:none; margin-top:10px; font-size:14px; line-height:1.5;}
+.card.active .details {display:block;}
+h2 {margin:0 0 10px 0;}
+table {width:100%; border-collapse:collapse; margin-top:30px;}
+th, td {border:1px solid #ddd; padding:10px; text-align:left;}
+th {background:#2c3e50; color:white;}
+</style>
+</head>
+
+<body>
+<header>
+<h1>Bordplader – simpelt overblik (HTH)</h1>
+<p>Klik på en type for at se alle detaljer</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Laminat" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🪵 Laminat</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Laminat er papir lag-på-lag med en slidstærk overflade (melamin), limet på en spånplade.</p>
+<p><b>Fordele</b><br>Billig løsning<br>Mange farver og designs<br>Slidstærk til almindeligt brug</p>
+<p><b>Ulemper</b><br>Tåler ikke vand i samlinger (spånplade suger)<br>Tåler ikke høj varme<br>Kan ridses</p>
+<p><b>Vedligehold</b><br>Tørres af med fugtig klud<br>Brug skærebræt og bordskåner</p>
+<p><b>CO₂ (LCA)</b><br>Oplyst: 38,1 kg CO₂/m²</p>
+<p>⚠️ OBS: EPD fra Nobia viser ca. 18,5 kg CO₂ pr. standardplade (1000x600x30 mm)<br>➡️ Tallene er derfor ikke direkte sammenlignelige</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=FiberCore" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🧱 FiberCore</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Laminat + en stærkere kerne (CDF – pressede træfibre).</p>
+<p><b>Fordele</b><br>Mere robust end almindelig laminat<br>Slank (typisk 12 mm)<br>Bedre slagstyrke</p>
+<p><b>Ulemper</b><br>Stadig følsom overfor varme og vand<br>Ikke så stærk som stenprodukter</p>
+<p><b>Vedligehold</b><br>Samme som laminat</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Kompaktlaminat" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🧪 Kompaktlaminat</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Massivt laminat – ingen spånplade</p>
+<p><b>Fordele</b><br>Tåler vand rigtig godt<br>Slank løsning (12 mm)<br>Meget holdbar</p>
+<p><b>Ulemper</b><br>Tåler stadig ikke høj varme<br>Kan bevæge sig (krumme)</p>
+<p><b>CO₂</b><br>34,6 kg CO₂/m²</p>
+<p>⚠️ Ikke verificeret mod EPD</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Linoleum" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🌿 Linoleum</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Naturmateriale (linolie, træmel m.m.)</p>
+<p><b>Fordele</b><br>Blød og varm overflade<br>Mere bæredygtigt valg</p>
+<p><b>Ulemper</b><br>Tåler ikke vand godt<br>Ridses nemt<br>Kræver vedligehold</p>
+<p><b>Vigtigt</b><br>Skal plejes løbende<br>Ikke egnet til hårdt brug</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Massivtræ" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🌳 Massivtræ</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Ægte træ – levende materiale</p>
+<p><b>Fordele</b><br>Flot og naturligt<br>Kan slibes og repareres<br>Lav CO₂</p>
+<p><b>CO₂</b><br>7,8 kg CO₂/m² ✔️ træ binder CO₂</p>
+<p><b>Ulemper</b><br>Kræver olie<br>Tåler ikke vand og varme<br>Arbejder</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Komposit" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🪨 Komposit</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Knust sten (kvarts) + lim</p>
+<p><b>Fordele</b><br>Meget slidstærk<br>Tåler pletter<br>Let at rengøre</p>
+<p><b>Ulemper</b><br>Tåler ikke høj varme<br>Kan få permanente skader<br>Ikke UV-bestandig</p>
+<p><b>CO₂</b><br>52,4 kg CO₂/m² ✔️ højt pga. produktion</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Keramik" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🔥 Keramik</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Brændt ler ved meget høj temperatur</p>
+<p><b>Fordele</b><br>Meget varmefast<br>Ridsefast<br>Tåler væske og kemi</p>
+<p><b>Ulemper</b><br>Kan knække ved slag<br>Dyr løsning</p>
+<p><b>CO₂</b><br>58,3 kg CO₂/m² ✔️ energitung</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Corian" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🧼 Corian</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Mineral + akryl</p>
+<p><b>Fordele</b><br>Kan repareres<br>Sømløse samlinger<br>Hygiejnisk</p>
+<p><b>Ulemper</b><br>Ikke varmefast<br>Kan ridses</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Granit" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🪨 Granit</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>100% natursten</p>
+<p><b>Fordele</b><br>Meget slidstærk<br>Tåler vand godt<br>Lang levetid</p>
+<p><b>Ulemper</b><br>Ikke 100% varmefast<br>Tung<br>Variation i udseende</p>
+<p><b>Vedligehold</b><br>Nem rengøring<br>Kan tåle de fleste midler<br>Skal imprægneres</p>
+<p>👉 Unikt naturprodukt – ingen plader er ens</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Marmor" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>⚪ Marmor / Kalksten</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Blødere natursten</p>
+<p><b>Fordele</b><br>Eksklusivt look<br>Unikt udtryk</p>
+<p><b>Ulemper</b><br>Ridses nemt<br>Tåler ikke syre<br>Ikke varmefast</p>
+<p><b>Vedligehold</b><br>Skal forsegles<br>Vedligeholdes løbende</p>
+<p>👉 Patina er en del af udseendet</p>
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<img src="https://via.placeholder.com/300x150?text=Rustfrit+stål" style="width:100%; border-radius:10px; margin-bottom:10px;">
+<h2>🔩 Rustfrit stål</h2>
+<div class="details">
+<p><b>Hvad er det?</b><br>Stålbordplade</p>
+<p><b>Fordele</b><br>Hygiejnisk<br>Ekstremt slidstærkt</p>
+<p><b>Ulemper</b><br>Får ridser hurtigt<br>Ikke varmefast over 95°C</p>
+<p><b>Vedligehold</b><br>Sæbevand<br>Tør efter mod kalk</p>
+<p>👉 Ridser er en del af designet</p>
+</div>
+</div>
+
+</div>
+
+<div style="padding:20px">
+<h2>KOMPLET PRISOVERSIGT</h2>
+<table>
+<tr>
+<th>Materiale</th><th>Budget</th><th>Standard</th><th>Premium</th><th>Eksklusiv</th><th>Salgsvinkel</th>
+</tr>
+<tr><td>Laminat</td><td>1.000–1.500</td><td>1.500–2.000</td><td>2.000–2.500</td><td>-</td><td>Billigt & praktisk</td></tr>
+<tr><td>Kompaktlaminat</td><td>-</td><td>2.000–3.000</td><td>3.000–4.000</td><td>-</td><td>Slankt & vandfast</td></tr>
+<tr><td>Massivtræ</td><td>-</td><td>2.500–4.000</td><td>4.000–6.000</td><td>-</td><td>Varmt & naturligt</td></tr>
+<tr><td>Fibercore</td><td>-</td><td>3.000–5.000</td><td>5.000–7.000</td><td>-</td><td>Slidstærk & moderne</td></tr>
+<tr><td>Komposit</td><td>-</td><td>4.000–6.000</td><td>6.000–9.000</td><td>-</td><td>Ensartet & stærk</td></tr>
+<tr><td>Keramik</td><td>-</td><td>3.000–5.000</td><td>5.000–8.000</td><td>8.000–13.000+</td><td>Mest robuste valg</td></tr>
+<tr><td>Granit</td><td>-</td><td>4.000–7.000</td><td>7.000–10.000</td><td>10.000–12.000+</td><td>Ægte natur & stærk</td></tr>
+<tr><td>Marmor/kalksten</td><td>-</td><td>5.000–8.000</td><td>8.000–11.000</td><td>11.000–13.000</td><td>Smukt men sart</td></tr>
+<tr><td>Rustfrit stål</td><td>-</td><td>5.000–7.000</td><td>7.000–9.000</td><td>-</td><td>Professionelt look</td></tr>
+</table>
+</div>
+
+<script>
+function toggle(card){card.classList.toggle('active');}
+</script>
+
+</body>
+</html>
